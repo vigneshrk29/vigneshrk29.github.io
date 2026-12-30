@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vignesh Radhakrishnan</title>
+<meta name="claude:search" content="Personal academic homepage of Vignesh Radhakrishnan, a biomechanist and engineer. Shows a portrait photo, a short bio, links including a CV, ongoing projects with a small video, publications, a poster, PhD thesis, experience and education. Plain single-column white page with blue links, in the style of a researcher's GitHub Pages site. Also called a CV site or online resume.">
+<meta name="description" content="Vignesh Radhakrishnan: biomechanist and engineer working on eye-tracking, movement and AI to reduce falls in older adults.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<!--
+  HOW TO EDIT THIS SITE
+  Each section starts with a comment in capitals, e.g. "ONGOING PROJECTS".
+  Change the words between the tags and leave the <tags> alone.
+  To add an item, copy a whole <li>...</li> block, paste it where you want it, and edit it.
+  Your photo and the project video are in the "media" folder. Keep that folder next to this file.
+  To update your CV, replace Vignesh_Radhakrishnan_CV.pdf with a new PDF of the same name.
+  To change the link colour, edit the first value after "link" below (the second is for dark mode).
+-->
+<style>
+:root{color-scheme:light dark;--link:light-dark(#1466b8,#7db8f5);--bg:light-dark(#fff,#151617);--ink:light-dark(#17191b,#eceef0);--soft:light-dark(#575d63,#a9b0b7);--line:light-dark(#dfe3e6,#33373b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:900px;margin:auto;padding-inline:20px}
+h1,h2,h3,p,ul{margin:0;padding:0}
+h1{font-size:clamp(32px,5vw,42px);line-height:1.1;font-weight:600;letter-spacing:-.02em}
+h2{font-size:27px;line-height:1.2;font-weight:500;margin-bottom:22px}
+h3{font-size:17px;line-height:1.45;font-weight:600}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+section{padding-top:46px}
+nav{border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:0 22px;padding-block:6px}
+nav a{color:inherit;display:inline-flex;align-items:center;min-height:44px}
+.about{display:flex;gap:40px;align-items:flex-start;margin-top:18px}
+.about img{width:210px;height:auto;border-radius:4px;flex:none}
+.links{margin-top:18px}
+.links span{color:var(--soft);margin-inline:5px}
+.list{list-style:none;display:grid;gap:26px}
+.dated li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:4px 24px}
+video{display:block;width:100%;max-width:440px;height:auto;aspect-ratio:16/9;margin-block:12px 8px;border:1px solid var(--line);border-radius:4px;background:#fdfdfd}
+.soft{color:var(--soft)}
+.list p a{margin-right:14px}
+footer{margin-top:60px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
+footer .wrap{padding-block:20px}
+@media(max-width:600px){nav .wrap{justify-content:flex-start;gap:0 16px;font-size:15px}.about{flex-direction:column}.dated li{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<!-- MENU -->
+<nav aria-label="Main"><div class="wrap"><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#education">Education</a></div></nav>
+
+<main class="wrap">
+
+<!-- NAME AND SUMMARY -->
+<section>
+  <h1>Vignesh Radhakrishnan</h1>
+  <div class="about">
+    <div>
+      <p>Biomechanist and engineer. I’m a postdoctoral research fellow at Liverpool John Moores University, combining eye-tracking, movement analysis and AI to reduce falls in older adults.</p>
+      <p class="links"><a href="mailto:vigneshrk@hotmail.com">vigneshrk@hotmail.com</a> <span>/</span> <a href="Vignesh_Radhakrishnan_CV.pdf">CV</a> <span>/</span> <a href="https://github.com/vigneshrk29">GitHub</a> <span>/</span> <a href="https://www.linkedin.com/in/vignesh-radhakrishnan-538351a3">LinkedIn</a> <span>/</span> <a href="https://orcid.org/0000-0002-9958-5883">ORCID</a> <span>/</span> <a href="https://etheses.whiterose.ac.uk/id/eprint/37016/">PhD thesis</a></p>
+    </div>
+    <!-- YOUR PHOTO: to change it, replace media/photo.jpg with another square picture -->
+    <img src="media/photo.jpg" width="480" height="480" alt="Vignesh Radhakrishnan in doctoral graduation robes">
+  </div>
+</section>
+
+<!-- ONGOING PROJECTS -->
+<section id="projects">
+  <h2>Ongoing projects</h2>
+  <ul class="list">
+    <li>
+      <h3>Identifying fall risks using gaze and three motion sensors in indoor environments</h3>
+      <p>Eye-tracking glasses and three motion sensors, used to study how the features of a home affect gaze and gait. With Mark Hollands.</p>
+      <video controls muted loop playsinline preload="metadata" poster="media/neon-imu-pipeline.jpg" src="media/neon-imu-pipeline.mp4" aria-label="The wearer's path in green and gaze in orange, drawn through a 3D map of a terraced house"></video>
+      <p><a href="https://vigneshrk29.github.io/Neon-IMU-Pipeline/">Website</a></p>
+    </li>
+    <li>
+      <h3>Motion reconstruction with a diffusion model</h3>
+      <p>A PyTorch model that reconstructs human motion from four sensors, with lower spatiotemporal errors than traditional biomechanical pipelines.</p>
+    </li>
+    <li>
+      <h3>Fall risk with foundation models</h3>
+      <p>Applying gait foundation models, including GaitFM and GaitEncoder, to develop new ways of detecting fall risk.</p>
+    </li>
+  </ul>
+</section>
+
+<!-- PUBLICATIONS AND POSTERS -->
+<section id="publications">
+  <h2>Selected publications and posters</h2>
+  <ul class="list">
+    <li>
+      <h3>Using body-worn sensors and computer vision to inform data-driven home modifications for falls prevention in older adults</h3>
+      <p>V. Radhakrishnan, N. M. Thomas, M. Hollands</p>
+      <p class="soft">Poster, Vivensa Foundation, 2025</p>
+      <p><a href="https://vivensafoundation.org.uk/wp-content/uploads/2025/12/Vignesh-Radhakrishnan-ECR-poster-Nov-2025.pdf">Poster</a></p>
+    </li>
+    <li>
+      <h3>Reducing soft tissue artefacts through projection of markers and microwave imaging: an exploratory study</h3>
+      <p>V. Radhakrishnan, M. Robinson, N. M. Fiorentino, S. B. Patil, A. Pelah</p>
+      <p class="soft"><em>Scientific Reports</em> 15, 7679, 2025</p>
+      <p><a href="https://doi.org/10.1038/s41598-025-89586-w">Paper</a></p>
+    </li>
+    <li>
+      <h3>Investigations into the reduction of soft tissue artefacts using projection of markers and microwave imaging</h3>
+      <p>V. Radhakrishnan</p>
+      <p class="soft">PhD thesis, University of York, 2025</p>
+      <p><a href="https://etheses.whiterose.ac.uk/id/eprint/37016/">Thesis</a></p>
+    </li>
+    <li>
+      <h3>Influence of multibody kinematic optimisation pipeline on marker residual errors</h3>
+      <p>V. Radhakrishnan, S. Patil, A. Pelah, P. Ellison</p>
+      <p class="soft"><em>Journal of Biomechanics</em> 177, 112395, 2024</p>
+      <p><a href="https://doi.org/10.1016/j.jbiomech.2024.112395">Paper</a></p>
+    </li>
+    <li>
+      <h3>Determining bone position from wearable antennas using microwave imaging: a feasibility study</h3>
+      <p>V. Radhakrishnan, P. Ellison, S. Patil, A. Pelah, M. Robinson</p>
+      <p class="soft"><em>URSI General Assembly and Scientific Symposium</em>, Sapporo, 2023</p>
+      <p><a href="https://eprints.whiterose.ac.uk/id/eprint/197303/">Paper</a></p>
+    </li>
+  </ul>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <h2>Experience</h2>
+  <ul class="list dated">
+    <li><div class="soft">2025 to now</div><div><h3>Postdoctoral research fellow, Liverpool John Moores University</h3><p>Eye-tracking, biomechanics and AI to understand and detect fall risk in the homes of older adults.</p></div></li>
+    <li><div class="soft">2024 to 2025</div><div><h3>Gait laboratory biomechanist, Alder Hey Children’s NHS</h3><p>Collected and processed movement, foot-pressure and muscle-activity data to support the diagnosis and treatment of children with neuromuscular conditions. Built analysis pipelines under ISO 13485 and CMAS standards.</p></div></li>
+    <li><div class="soft">2023</div><div><h3>R&amp;D engineering intern, KRAI</h3><p>Deep learning for gait-based emotion detection, and pose estimation from ordinary video.</p></div></li>
+    <li><div class="soft">2020 to 2023</div><div><h3>Demonstrator, University of York</h3><p>Designed and delivered an undergraduate course on clinical gait analysis using open-source motion-capture data and MATLAB. Demonstrated in controls, medical imaging and programming.</p></div></li>
+    <li><div class="soft">2016 to 2020</div><div><h3>Steering systems engineer, NSK (USA, Japan, Germany)</h3><p>Built hardware-in-the-loop test environments for steering systems to ISO 26262 and ASPICE, and managed international projects with headquarters in Japan.</p></div></li>
+  </ul>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <h2>Education</h2>
+  <ul class="list dated">
+    <li><div class="soft">2020 to 2025</div><div><h3>PhD, Biomechanics and Microwave Imaging, University of York</h3><p><a href="https://etheses.whiterose.ac.uk/id/eprint/37016/">Read the thesis</a></p></div></li>
+    <li><div class="soft">2014 to 2016</div><div><h3>MS, Electrical and Computer Engineering, Georgia Institute of Technology</h3><p>Specialised in control systems, with a minor in mechanical engineering.</p></div></li>
+  </ul>
+</section>
+</main>
+
+<footer><div class="wrap">Based in the UK. No visa sponsorship required.</div></footer>
+</body>
+</html>
